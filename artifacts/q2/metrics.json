@@ -1,0 +1,14 @@
+{
+  "custom_metrics": {
+    "silhouette_score": 0.16050735116004944,
+    "davies_bouldin_score": 1.967229895764108,
+    "calinski_harabasz_score": 18.279609655841174,
+    "neighbor_consistency": 0.9429856538772583
+  },
+  "baseline_metrics": {
+    "silhouette_score": 0.11370239406824112,
+    "davies_bouldin_score": 2.3790169154028606,
+    "calinski_harabasz_score": 11.644951265743192,
+    "neighbor_consistency": 0.7134936451911926
+  }
+}
